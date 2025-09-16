@@ -1,0 +1,40 @@
+.input{
+    align-items: center;
+    
+}
+
+body{
+  background-image: url(https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/c452bc87-4e20-44eb-a9d2-ad10ed8b373b/dccknnj-096418d3-906a-462b-9457-93aeb177c214.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2M0NTJiYzg3LTRlMjAtNDRlYi1hOWQyLWFkMTBlZDhiMzczYlwvZGNja25uai0wOTY0MThkMy05MDZhLTQ2MmItOTQ1Ny05M2FlYjE3N2MyMTQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.FouZu4dLOuIPNDk0RIY4sKukHVz1lxsL7LRafFJW0WQ);
+
+}
+
+.EstatusTarea {
+  display: flex;
+  align-items: center;
+  font-family: sans-serif;
+  gap: 10px;
+  
+  
+}
+
+.label {
+  font-size: 16px;
+  color: #333;
+}
+
+.circulo {
+  width: 40px;
+  height: 40px;
+  background-color: #e0e0e0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+  color: #000;
+}
+
+.h1{
+  text-align: center;
+}
